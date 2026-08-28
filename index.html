@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Business Contest KING 2026 / Eチーム — 第二キャンパス 事業計画書">
+</head>
+<body>
+<title>第二キャンパス事業計画書</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --ground:#E9E7E0;
+  --paper:#FFFFFF;
+  --ink:#1B1D2A;
+  --ink-2:#4A4E63;
+  --ink-3:#83879B;
+  --rule:#D3D2CC;
+  --rule-2:#B2B1AB;
+  --band:#B8801F;
+  --band-ink:#FFFFFF;
+  --sub:#F6E7C6;
+  --sub-ink:#5A3D07;
+  --flag:#8C4A1B;
+  --flag-soft:#F8EEE3;
+  --accent:#33406E;
+  --paper-shadow:0 1px 3px rgba(27,29,42,.10),0 12px 32px rgba(27,29,42,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101220;
+    --paper:#191C2B;
+    --ink:#E9E9F0;
+    --ink-2:#ADB0C2;
+    --ink-3:#7B7F94;
+    --rule:#2C3044;
+    --rule-2:#414660;
+    --band:#8A5E14;
+    --band-ink:#FFF6E6;
+    --sub:#33280F;
+    --sub-ink:#EFD7A6;
+    --flag:#D89A62;
+    --flag-soft:#2A2318;
+    --accent:#8FA3E0;
+    --paper-shadow:0 1px 3px rgba(0,0,0,.5);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101220;
+  --paper:#191C2B;
+  --ink:#E9E9F0;
+  --ink-2:#ADB0C2;
+  --ink-3:#7B7F94;
+  --rule:#2C3044;
+  --rule-2:#414660;
+  --band:#8A5E14;
+  --band-ink:#FFF6E6;
+  --sub:#33280F;
+  --sub-ink:#EFD7A6;
+  --flag:#D89A62;
+  --flag-soft:#2A2318;
+  --accent:#8FA3E0;
+  --paper-shadow:0 1px 3px rgba(0,0,0,.5);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased;
+}
+.sheet{
+  max-width:1000px;margin:32px auto;background:var(--paper);
+  border:1px solid var(--rule);box-shadow:var(--paper-shadow);
+  padding:56px 52px 64px;
+}
+@media(max-width:700px){.sheet{margin:0;padding:32px 20px 44px;border-left:none;border-right:none}}
+
+.dochead{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.dochead .l h1{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:22px;line-height:1.5;margin:0 0 2px;letter-spacing:.04em}
+.dochead .l .sub{font-size:12.5px;color:var(--ink-2);letter-spacing:.04em}
+.dochead .r{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-2);text-align:right;line-height:2;letter-spacing:.04em}
+.dochead .r .team{font-family:"Zen Old Mincho",serif;font-size:19px;font-weight:600;color:var(--ink);letter-spacing:.1em}
+.rule-heavy{border:none;border-top:2px solid var(--ink);margin:0 0 4px}
+.rule-light{border:none;border-top:1px solid var(--rule-2);margin:0 0 30px}
+
+.case{margin-bottom:34px}
+.case .lb{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:8px}
+.case .body{font-family:"Zen Old Mincho",serif;font-size:17px;line-height:1.85;border-left:3px solid var(--band);padding:2px 0 2px 18px}
+.case .note{font-size:12.5px;color:var(--ink-2);margin-top:10px;padding-left:21px}
+
+.tablewrap{overflow-x:auto;border:1px solid var(--rule-2)}
+table.plan{border-collapse:collapse;width:100%;min-width:720px}
+table.plan th,table.plan td{border:1px solid var(--rule-2);vertical-align:top}
+th.major{
+  background:var(--band);color:var(--band-ink);width:96px;padding:14px 10px;
+  font-family:"Zen Old Mincho",serif;font-size:15px;font-weight:600;
+  line-height:1.5;letter-spacing:.08em;text-align:center;
+}
+th.minor{background:var(--sub);color:var(--sub-ink);width:150px;padding:13px 14px;font-size:13.5px;font-weight:700;text-align:left;line-height:1.6}
+td.body{background:var(--paper);padding:15px 18px;font-size:14px;line-height:1.85}
+td.body > :first-child{margin-top:0}
+td.body > :last-child{margin-bottom:0}
+td.body p{margin:0 0 11px}
+td.body ul,td.body ol{margin:0 0 11px;padding-left:1.25em}
+td.body li{margin-bottom:5px}
+td.body h4{font-size:13px;font-weight:700;margin:16px 0 6px;letter-spacing:.03em}
+td.body h4:first-child{margin-top:0}
+strong{font-weight:700}
+em{font-style:normal;font-weight:500;box-shadow:inset 0 -8px 0 var(--sub)}
+
+.mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.fig{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;font-weight:600;font-size:15px}
+.chk{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.1em;color:var(--flag);border:1px solid var(--flag);padding:1px 5px;margin-left:5px;white-space:nowrap;vertical-align:2px}
+.calc{
+  font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
+  background:var(--ground);border:1px solid var(--rule);
+  padding:12px 14px;margin:10px 0;font-size:12px;line-height:1.95;overflow-x:auto;white-space:pre;
+}
+.src{font-size:11.5px;color:var(--ink-3);font-family:"IBM Plex Mono",monospace;letter-spacing:.02em}
+.quote{border-left:2px solid var(--rule-2);padding-left:14px;margin:10px 0;font-family:"Zen Old Mincho",serif;font-size:14.5px;line-height:1.85}
+.blank{background:var(--flag-soft);border:1px dashed var(--flag);padding:11px 13px;margin:10px 0;font-size:13px;line-height:1.75;color:var(--ink-2)}
+.blank b{color:var(--flag)}
+
+table.mini{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:13px}
+table.mini th,table.mini td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top;line-height:1.7}
+table.mini th{background:var(--ground);font-weight:700;font-size:12px;white-space:nowrap}
+table.mini tr.key td{background:var(--sub)}
+table.mini td.n{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+figure{margin:12px 0 4px;padding:0}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:12px;color:var(--ink-2);margin-top:8px;line-height:1.7}
+.d-box{fill:var(--paper);stroke:var(--rule-2);stroke-width:1}
+.d-core{fill:var(--band);stroke:none}
+.d-arrow{stroke:var(--rule-2);stroke-width:1;fill:none}
+.d-t{font-family:"Zen Kaku Gothic New",sans-serif;font-size:11px;fill:var(--ink)}
+.d-t-on{font-family:"Zen Kaku Gothic New",sans-serif;font-size:11.5px;font-weight:700;fill:var(--band-ink)}
+.d-s{font-family:"IBM Plex Mono",monospace;font-size:9.5px;fill:var(--ink-3)}
+
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--rule);font-size:11.5px;color:var(--ink-3);line-height:1.9}
+@media print{
+  body{background:#fff}
+  .sheet{margin:0;box-shadow:none;border:none;padding:0;max-width:none}
+  .tablewrap{overflow:visible;border:none}
+  table.plan{min-width:0}
+  tr{break-inside:avoid}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="sheet">
+
+<div class="dochead">
+  <div class="l">
+    <h1>Business Contest KING 2026<br>事業計画書</h1>
+    <div class="sub">Business Contest KING 実行委員会</div>
+  </div>
+  <div class="r">
+    <div class="team">Eチーム</div>
+    <div>作成年月日　2026.08.28</div>
+    <div>たたき台 v1</div>
+  </div>
+</div>
+<hr class="rule-heavy">
+<hr class="rule-light">
+
+<div class="case">
+  <span class="lb">ケース</span>
+  <div class="body">あなたたちが創りたい社会を描け。<br>そして、その社会への第一歩となる事業を創れ。</div>
+</div>
+
+<div class="tablewrap">
+<table class="plan">
+
+<!-- ============ 創りたい社会 ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="2">創りたい社会</th>
+  <th class="minor">創りたい社会</th>
+  <td class="body">
+    <p style="font-family:'Zen Old Mincho',serif;font-size:17px;line-height:1.7"><strong>どこの大学を選んでも、青春の量が変わらない社会。</strong></p>
+    <p>同じ4年間なのに、東京の学生と地方の学生とでは、出会う人の数も、経験の量も、桁が違う。学力でも努力でもなく、<em>入学した場所だけで決まってしまっている。</em></p>
+    <p>そして街の側から見れば、毎年数百人の若者が4年間も住んでいるのに、一円も落とさず、誰とも繋がらず、消えていく。<strong>学生が損をし、街も損をしている。</strong></p>
+    <div class="blank"><b>要記入：</b>この社会像に定めた経緯（チームの原体験）。地方大学に通っているメンバーの実感をそのまま書く。金田審査員が最も見る部分。</div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">まず達成したい理想</th>
+  <td class="body">
+    <p><strong>地方の大学生が、大学の外の「街」に、毎週行く場所を持っている状態。</strong></p>
+    <p>単発のイベントに1回参加することではない。<em>来週も再来週も同じ場所に行けば、同じ顔ぶれに会える</em>——この継続性こそが、東京の学生が当たり前に持っているものである。</p>
+    <p>そしてその場所が<strong>中心市街地にある</strong>こと。学生が街に出て、店に金が落ち、4年間で街に知り合いができる。<em>そうなって初めて、卒業後の選択肢に「ここに残る」が入る。</em></p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ ビジネスアイデア ============ -->
+<tbody>
+<tr>
+  <th class="major">ビジネス<br>アイデア</th>
+  <th class="minor">タイトル</th>
+  <td class="body">
+    <p style="font-family:'Zen Old Mincho',serif;font-size:19px;font-weight:600;line-height:1.5">第二キャンパス</p>
+    <p><strong>週に一晩だけ、大学の枠を越えて現れるキャンパス。</strong>地方都市の中心市街地に、毎週、若者が集まる夜をつくる。</p>
+    <p><em>計画を書くのではなく、実行して数字で返す。</em>商工会議所と自治体から受託し、複数大学の学生を送迎付きで集め、来街者数・消費額・継続率を可視化して政策のKPIとして報告する。<strong>地域活性化を「実行」する事業者である。</strong></p>
+    <p class="src">「若者が来ない・残らない地方都市を、毎週人が集まる夜をつくることによって救うサービスです」</p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ 問題選定 ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="4">問題選定</th>
+  <th class="minor">問題</th>
+  <td class="body">
+    <p><strong>地方都市が、大学生を4年間も抱えていながら、街に滞留させることも、卒業後に定着させることもできていない問題。</strong></p>
+    <p class="src">※ 学生本人にとっては「遊ぶ場所も出会いもない」として現れ、街にとっては「若者が来ない・残らない」として現れる。同じ問題の表と裏である。</p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">定性的根拠</th>
+  <td class="body">
+    <p>大学は若者を地域に<strong>集める</strong>装置としては機能している。だが<strong>留める</strong>装置としてはまったく機能していない。理由は3つ重なっている。</p>
+    <ol>
+      <li><strong>学内に同年代の異性が構造的にいない</strong>——会津大学の女子比率は11.2%。学内で完結するかぎり、この比率は4年間変わらない</li>
+      <li><strong>夜、街に出る手段がない</strong>——地方は車社会で夜の公共交通がない。酒を飲めば帰れない。<em>結果、行動範囲が大学とアパートの徒歩圏に固定される</em></li>
+      <li><strong>大学をまたいだ所属先が存在しない</strong>——都市部にはインカレサークルが大量にあるが、地方にはほぼない。学生の無償運営に依存する仕組みなので、大学間の距離が遠い地方では移動の手配コストが個人の負担能力を超え、<strong>自然発生しない</strong></li>
+    </ol>
+    <p>その結果、学生は<strong>大学とアパートを往復するだけで4年間を終える。</strong>街に一度も接点を持たないまま卒業し、当然のように出ていく。</p>
+    <p><em>街の側から見れば、毎年数百人の若者が4年間も住んでいるのに、一円も落とさず、誰とも繋がらず、消えていく。</em></p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">定量的データ</th>
+  <td class="body">
+    <h4>なぜ若者は都市を選ぶのか</h4>
+    <table class="mini">
+      <tr><th><strong>若者が都市に住みたい理由</strong></th><td class="n"><span class="fig">「娯楽の豊富さ」51.2%</span></td><td>「暮らしやすさ」63.4%に次ぐ第2の理由。<strong>雇用の次に大きい要因が「遊べるかどうか」</strong></td></tr>
+      <tr><th>18歳が将来暮らしたい場所</th><td class="n">都市 56.5% / 地方 43.5%</td><td>日本財団 18歳意識調査</td></tr>
+      <tr><th>地方の若者の娯楽の実態</th><td class="n">—</td><td>ボウリング・カラオケ・ゲームセンターに集中（＝<strong>都市型娯楽の縮小版</strong>）</td></tr>
+    </table>
+
+    <h4>学内で出会えない構造</h4>
+    <table class="mini">
+      <tr><th>工学部の女子学生比率</th><td class="n"><span class="fig">16.7%</span></td><td>6人に1人。機械系・電気通信系はさらに低い</td></tr>
+      <tr><th>大学学部全体の女子比率</th><td class="n"><span class="fig">46.1%</span></td><td>令和7年度・過去最高（122万人）。<strong>工学部との差 29.4pt</strong></td></tr>
+      <tr><th>全国の大学数</th><td class="n">812校</td><td>国立85 / 公立103 / 私立624（令和7年度・確定値）</td></tr>
+      <tr><th>供給側の母数</th><td class="n">短大292校 7.1万人<br>専門学校2,658校 56.9万人</td><td>大学だけを見ていると取りこぼす</td></tr>
+    </table>
+
+    <h4>最初の1都市 ── 福島県会津若松市の実データ</h4>
+    <table class="mini">
+      <tr class="key"><td><strong>会津大学の男女比</strong></td><td class="n"><span class="fig">男 88.8% / 女 11.2%</span></td><td>学部生 男958人 / 女119人。<strong>全国の工学部平均16.7%より、さらに5.5pt低い</strong></td></tr>
+      <tr><td>会津大学の性格</td><td class="n">—</td><td>コンピュータ理工学部のみの単科大学。<strong>学内で異性と出会う可能性が構造的にゼロに近い</strong></td></tr>
+      <tr class="key"><td><strong>卒業生の地域外就職率</strong></td><td class="n"><span class="fig">8割</span></td><td><strong>4年間を過ごしても、地域に定着しない</strong></td></tr>
+      <tr><td>会津若松市の人口</td><td class="n">12.9万人 → 12.0万人</td><td>▲7%。近年は<strong>約1,000人/年</strong>のペースで減少</td></tr>
+      <tr class="key"><td><strong>生産年齢人口</strong></td><td class="n"><span class="fig">▲14.4%</span></td><td>7.9万人 → 6.76万人。<strong>総人口の減少率の2倍の速さで若者が消えている</strong></td></tr>
+      <tr><td>市の姿勢</td><td class="n">—</td><td><strong>「スマートシティ会津若松」</strong>としてICT実証実験を積極的に誘致。市自身が<strong>「12万人都市という実証実験に適切な規模」</strong>と表明している</td></tr>
+    </table>
+    <p class="src">出典：内閣府「地域課題分析レポート」2024年秋号／日本財団「18歳意識調査 第29回 地方創生」／文部科学省「令和7年度学校基本統計（確定値）」／文部科学省「学校基本調査」2024年／会津若松市・経済産業省 産業構造審議会提出資料／大学ポートレート</p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">問題選定の妥当性</th>
+  <td class="body">
+    <h4>「若者が遊べないこと」は、国が認識している流出要因である</h4>
+    <p>内閣府の調査で、若者が都市に住みたい理由として<strong>「娯楽の豊富さ」を51.2%が挙げている。</strong>雇用に次ぐ第2の要因が「遊べるかどうか」である。<em>個人の願望ではなく、人口移動を説明する変数として国が把握している。</em></p>
+
+    <h4>そして会津若松では、その帰結が数字で出ている</h4>
+    <p>会津大学の卒業生の<strong>8割が地域外に就職する。</strong>市の生産年齢人口は<strong>▲14.4%</strong>——総人口の減少率▲7%の、ちょうど2倍の速さで若者が消えている。</p>
+
+    <h4>損失は2段階で発生している</h4>
+    <div class="calc">＜第1段階：在学中の4年間＞
+  市内の学生が中心市街地で使う金額が、ほぼゼロ
+
+    会津若松市内の大学・短大・専門学校の学生   約2,000人  ← 要検証
+    × 夜の消費が月1,000円 → 月5,000円 になった場合の差額
+    = 2,000人 × 4,000円 × 12ヶ月
+    = 年 約9,600万円 の消費機会損失
+
+＜第2段階：卒業後＞
+  会津大学の卒業生 約240人/年 のうち 8割 ＝ 約192人 が
+  地域外へ出ていく
+
+    1人が地域に残った場合の年間の経済効果（消費＋納税）
+    を仮に220万円とすると                     ← 要検証
+    192人 × 220万円 = 年 約4.2億円 が毎年失われている
+
+  ※ 学生数・消費額・経済効果はいずれも仮置き。Day 3で
+    会津若松市の統計により差し替える</div>
+
+    <h4>なぜ今まで手が打たれなかったのか</h4>
+    <p>市はすでにスマートシティAiCTで<strong>「雇用を作る」</strong>アプローチを取っている。だが若者が都市を選ぶ理由の第2位は雇用ではなく<strong>娯楽</strong>である。<em>働く場所を作っても、遊ぶ場所がなければ残らない。</em>そして「遊ぶ場所」に手を打った自治体は、ほとんど存在しない。</p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ 課題特定 ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="7">課題特定</th>
+  <th class="minor">ターゲット・<br>ペルソナ</th>
+  <td class="body">
+    <ul>
+      <li><strong>氏名：</strong>山口 拓也（やまぐち たくや）</li>
+      <li><strong>年齢：</strong>21歳／<strong>会津大学 コンピュータ理工学部 3年</strong></li>
+      <li><strong>居住：</strong>福島県会津若松市。大学から自転車15分のアパート。実家は宮城県</li>
+      <li><strong>学内の環境：</strong><strong>学部の女子比率は11.2%</strong>（男958人に対し女119人）</li>
+      <li><strong>所属：</strong>学科のサークル1つ。メンバー20人のうち女子1人</li>
+      <li><strong>バイト：</strong>個別指導塾 週2</li>
+      <li><strong>移動手段：</strong>自転車。車は持っていない（持っていても飲めば運転できない）</li>
+      <li><strong>可処分所得：</strong>仕送りとバイトで月8万円前後</li>
+      <li><strong>卒業後：</strong>会津大学の卒業生の<strong>8割は地域外の企業に就職する</strong>。拓也も東京の企業を受けるつもりでいる</li>
+    </ul>
+    <div class="blank"><b>要検証：</b>Day 2〜3で、地方大学の学生に実際にヒアリングする。とくに<strong>「金曜の夜に何をしているか」</strong>を聞くこと。「初期顧客が実在する根拠」に直結する。</div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">背景・ストーリー</th>
+  <td class="body">
+    <p>入学時は「大学生になったら変わる」と思っていた。実際に入ってみると、<strong>学部の女子は11.2%</strong>。学科は男ばかり、サークルも同じ顔ぶれ、バイト先は主婦と高校生。</p>
+    <p>2年生の途中で気づいた。<strong>このまま4年間、新しい人に出会わずに終わる。</strong></p>
+    <p>マッチングアプリを入れてみたが、半径10km以内の同年代が数人しか出てこなかった。街コンを探したら、開催は県庁所在地で月1回、参加費6,000円、しかも社会人向けだった。</p>
+    <div class="quote">東京の友達のインスタを見ると、毎週知らない人と飲んでる。<br>こっちは金曜の夜、同じ4人でスマブラしてる。</div>
+    <p>会津若松には会津大学のほかに<strong>会津大学短期大学部</strong>があり、市内には専門学校もある。<em>自転車で行ける距離に女子学生はいる。だが、接点がない。</em></p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">現状の対処法</th>
+  <td class="body">
+    <table class="mini">
+      <tr><th>手段</th><th>限界</th></tr>
+      <tr><td>マッチングアプリ</td><td><strong>地方は母数が足りない。</strong>都市の人口密度を前提に設計されており、ネットワーク効果が働かない</td></tr>
+      <tr><td>街コン・婚活パーティー</td><td>県庁所在地でしか開催されない。<span class="mono">1回5,000〜6,000円</span>。社会人向け。<strong>そして一回性で関係が続かない</strong></td></tr>
+      <tr><td>大学内のサークル</td><td>同じ大学で完結するため、<strong>男女比が変わらない</strong></td></tr>
+      <tr><td>インカレサークル</td><td><strong>地方にはほぼ存在しない</strong></td></tr>
+      <tr><td>バイト先</td><td>同年代がいるとは限らない。選べない</td></tr>
+      <tr><td>何もしない（最多）</td><td>4年間が過ぎる</td></tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th class="minor">理想的な対処法</th>
+  <td class="body">
+    <ul>
+      <li>大学の外に、<strong>毎週決まった曜日に行く場所</strong>がある</li>
+      <li>そこに行けば<strong>他大学の同年代がいる</strong>（男女比が偏っていない）</li>
+      <li><strong>行き帰りの足を気にしなくていい</strong>ので、酒が飲める</li>
+      <li>1回で終わらないので、<strong>関係が積み上がる</strong></li>
+      <li>学生でも払える金額である</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th class="minor">インサイト</th>
+  <td class="body">
+    <div class="quote">「出会いがないんじゃなくて、行く場所がない。」</div>
+    <div class="quote">「一回会っても、次に会う口実がないと続かない。」</div>
+    <div class="blank"><b>要記入：</b>この2つは仮説。<strong>Day 2〜3のヒアリングで実際の言葉に差し替える。</strong></div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">顧客情報<br>（＝支払者：地域）</th>
+  <td class="body">
+    <h4>会津若松市（自治体）</h4>
+    <ul>
+      <li>人口12.0万人。近年は<strong>約1,000人/年</strong>のペースで減少</li>
+      <li><strong>生産年齢人口 ▲14.4%</strong>——総人口の減少率▲7%の2倍の速さ</li>
+      <li><strong>会津大学卒業生の8割が地域外に就職</strong>。若者を集めながら、留められていない</li>
+      <li>「スマートシティ会津若松」でICT実証を積極的に誘致。<strong>実証実験に前向きな文化がある</strong></li>
+      <li>すでにスマートシティAiCTで<strong>「雇用を作る」</strong>手は打っている。<em>だが「遊ぶ場所を作る」手はまだ打っていない</em></li>
+    </ul>
+
+    <h4>会津若松商工会議所・商店街（商業者）</h4>
+    <ul>
+      <li>中心市街地の来街者減少と空き店舗が慢性的な課題</li>
+      <li>市内に数千人の学生が住んでいるのに、<strong>そのほとんどが中心市街地に来ない</strong></li>
+      <li>平日夜の空席が埋まらない</li>
+      <li><strong>街コンの起源は商店街の活性化策だった</strong>（2004年 宇都宮「宮コン」／年6回で経済効果2億円）。<em>この種の事業に金を出す前例が業界内にある</em></li>
+    </ul>
+
+    <h4>両者に共通する事情</h4>
+    <ul>
+      <li><strong>職員数と専門人材が不足しており、実効性のある計画づくりも実行も難しい</strong>とされている</li>
+      <li>コンサルに委託しても<strong>報告書で終わる</strong>。しかも失敗要因は<strong>「テンプレ的アプローチ」</strong>——他地域の成功事例を持ち込み、地元の現実に合わない</li>
+      <li>経産省「戦略的中心市街地商業等活性化支援事業費補助金」など<strong>ソフト事業を対象とする補助制度は存在する</strong>。<em>財源はある。実行する人がいない</em></li>
+    </ul>
+    <div class="blank"><b>要検証：</b>会津若松市の中心市街地活性化関連予算と、会津若松商工会議所の事業予算の規模。市内の空き店舗数。Day 3で確認する。</div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">現状の課題／<br>理想的な状態</th>
+  <td class="body">
+    <h4>根本原因</h4>
+    <ol>
+      <li><strong>母集団の欠如</strong>——学内に同年代の異性が構造的にいない（16.7%）</li>
+      <li><strong>移動の断絶</strong>——夜の足がなく、飲めば帰れない。行動範囲が徒歩圏に固定される</li>
+      <li><strong>継続性の欠如</strong>——既存の手段はすべて一回性。関係が積み上がらない</li>
+      <li><strong>供給者の不在</strong>——インカレサークルは無償の学生運営に依存するが、地方では移動コストが個人の負担能力を超えて成立しない</li>
+      <li><strong>街の側にも手段がない</strong>——若者に来てほしいと思っていても、自治体も商工会議所も<strong>毎週人を集め続ける実行部隊を持っていない</strong></li>
+    </ol>
+    <h4>理想的な状態（学生）</h4>
+    <p>金曜の夜、行く場所がある。行けば知っている顔と知らない顔が半々でいる。飲んでも帰れる。来週も同じ場所がある。<em>——東京の学生が、意識せずに手にしているもの。</em></p>
+    <h4>理想的な状態（街）</h4>
+    <p>毎週金曜、中心市街地に数百人の若者が来る。店に金が落ちる。<strong>その効果が来街者数・消費額として数字で見える。</strong><em>そして4年間で街に知り合いができた学生は、卒業後の選択肢に「ここに残る」が入る。</em></p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ ソリューション ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="4">ソリュー<br>ション</th>
+  <th class="minor">解決する課題</th>
+  <td class="body">
+    <p><strong>①母集団 ②移動 ③継続性</strong>——この3つを同時に解く。1つでも欠けると成立しない。既存の手段はどれか1つしか解いていない。</p>
+    <p>そのうえで、<strong>街に対しては「若者の滞留」を実行し、その効果を数値で返す。</strong>財源も政策目的もあるのに、毎週人を集め続ける実行部隊がどこにもいない。</p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">商品概要</th>
+  <td class="body">
+    <p style="font-size:15px"><strong>第二キャンパスは、イベント運営会社でもコンサルティング会社でもない。「実行する地域活性化事業者」である。</strong></p>
+    <p>地域活性化の現場には、計画を書く人と箱を作る人はいるが、<em>毎週人を集め続ける人がいない。</em>当社はそこだけを担い、成果を数値で返す。</p>
+    <p><em>自社では運営しない。</em>各地域では大学の学生団体・学生スタッフが運営し、当社はその<strong>型・システム・送迎の手配・データ</strong>を提供する。ここが労働集約から抜ける設計の核心である。</p>
+
+    <table class="mini">
+      <tr><th>①</th><td><strong>プログラムの型</strong><br>週1回・固定曜日・23:30終了。毎回のテーマ活動（ボードゲーム、料理、スポーツ観戦、地元店の手伝い等）を年間パッケージで提供。<strong>運営マニュアル込みなので、学生スタッフでも回せる</strong></td></tr>
+      <tr><th>②</th><td><strong>参加者管理システム</strong><br>学生証で本人確認。予約時に<strong>大学・学年・性別の比率を自動調整</strong>し、偏りを防ぐ。決済まで一気通貫。<em>個人の幹事には絶対にできない部分</em></td></tr>
+      <tr><th>③</th><td><strong>送迎の共同手配</strong><br>複数大学ぶんをまとめて地元バス会社に運行委託。<strong>1校では採算が合わない送迎を、束ねることで成立させる</strong></td></tr>
+      <tr><th>④</th><td><strong>提携店ネットワーク</strong><br>平日夜が空いている飲食店・空き店舗を開拓し、会場として提供。当社は不動産を持たない</td></tr>
+      <tr><th>⑤</th><td><strong>地域向けダッシュボード（地域活性化コンサルとしての中核）</strong><br><em>ここが商工会議所・自治体が金を払う理由。</em>毎回の開催について<strong>来街者数・中心市街地での消費額・継続参加率・大学別の参加比率</strong>を計測し、月次でレポートする。<strong>補助金の実績報告と、次年度の政策立案にそのまま使える形</strong>で提出する</td></tr>
+      <tr><th>⑥</th><td><strong>大学向けダッシュボード</strong><br>個人を特定しない形で、学部・学年別の参加状況と継続率を可視化。<strong>参加が途絶えた学生の傾向を、相談窓口に来る前に検知する</strong></td></tr>
+    </table>
+
+    <h4>AIをどこに・何のために使うか</h4>
+    <table class="mini">
+      <tr><th>使う場所</th><th>目的</th><th>使い方</th></tr>
+      <tr><td>参加者のマッチング編成</td><td>毎回の卓・グループ編成を最適化する</td><td>大学・学部・参加履歴から、<strong>初参加者が孤立しない組み合わせ</strong>を生成。同じ人とばかり当たらないように分散させる</td></tr>
+      <tr><td>離脱予兆の検知</td><td>大学に「危ない学生」を知らせる</td><td>参加頻度の急な低下、予約後のキャンセル連続などのパターンから離脱リスクを推定し、大学の学生支援課へ集計値で通知</td></tr>
+      <tr><td>プログラム改善</td><td>どのテーマが継続率に効くかを学習</td><td>回ごとの参加率・再参加率から、テーマの当たり外れを地域特性込みで学習し、翌月の企画に反映</td></tr>
+      <tr><td><strong>人が担う</strong></td><td>—</td><td><strong>当日の場の空気づくり。ここは現地の学生スタッフにしかできない</strong></td></tr>
+    </table>
+
+    <h4>法規制への対応（重要）</h4>
+    <p>風営法では「<strong>深夜（0時以降）</strong>」「<strong>遊興</strong>」「<strong>飲酒</strong>」の3要件をすべて満たす営業に特定遊興飲食店営業の許可が必要となり、無許可営業は営業停止・罰則の対象となる。</p>
+    <p><strong>本事業は23:30に終了することで「深夜」の要件を外し、通常の飲食店営業の枠内で完結する。</strong>深夜酒類提供飲食店の届出も不要。</p>
+    <p><em>そして地方は帰りの足がないため、そもそも深夜まで開催する必要がない。制約と事業設計が一致している。</em></p>
+    <div class="blank"><b>要確認：</b>送迎は<strong>道路運送法</strong>（白タク規制）に抵触しないよう、<strong>地元バス会社・タクシー会社への運行委託</strong>とする。自前運行はしない。Day 3までに委託形態を確認する。</div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">利用フロー<br>（学生）</th>
+  <td class="body">
+    <ol>
+      <li><strong>登録</strong>——LINEで大学・学年・学生証を登録。学生であることを確認（安全性の担保）</li>
+      <li><strong>今週の告知</strong>——水曜にその週のテーマと参加予定人数（男女比つき）が届く</li>
+      <li><strong>予約</strong>——参加ボタンを押す。<strong>比率が偏る場合は自動で調整</strong></li>
+      <li><strong>送迎</strong>——金曜18:40に大学前からシャトル</li>
+      <li><strong>開催</strong>——19:00〜23:30。テーマ活動＋飲食</li>
+      <li><strong>帰宅</strong>——23:40のシャトルで大学・主要駅へ</li>
+    </ol>
+    <h4>Before / After</h4>
+    <table class="mini">
+      <tr><th></th><th>Before</th><th>After</th></tr>
+      <tr><td>金曜の夜</td><td>同じ4人でゲーム</td><td>他大学の学生と飲む</td></tr>
+      <tr><td>知り合う人数</td><td class="n">4年間でほぼ増えない</td><td class="n">月4回 × 新規数名</td></tr>
+      <tr><td>酒</td><td>飲むと帰れないので飲まない</td><td><strong>送迎があるので飲める</strong></td></tr>
+      <tr><td>関係の継続</td><td>一回会って終わり</td><td><strong>来週も同じ場所にいる</strong></td></tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th class="minor">利用フロー<br>（飲食店・自治体）</th>
+  <td class="body">
+    <p><strong>飲食店：</strong>平日夜の空席を確定で埋められる。貸切料または送客手数料を受け取る。学生が常連化すれば通常営業にも波及する。</p>
+    <p><strong>自治体：</strong>中心市街地への若者の流入、空き店舗の活用、飲酒運転の抑止、若者の地域定着——4つの政策目的を1つの事業で満たせる。月次でレポートを提出する。</p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ 競合分析 ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="2">競合分析</th>
+  <th class="minor">直接競合・<br>間接競合・放置</th>
+  <td class="body">
+    <h4>A. 若者の「夜の選択肢」として競合するもの</h4>
+    <table class="mini">
+      <tr><th>業態</th><th>できること</th><th>解決できないこと（構造的な理由）</th></tr>
+      <tr><td>チェーン居酒屋</td><td>安く飲める場所</td><td><strong>一緒に行く相手は自分で用意する必要がある。</strong>新しい人との接点はゼロ</td></tr>
+      <tr><td>カラオケ・ボウリング・<br>ゲームセンター</td><td>遊ぶ場所</td><td>同じメンバーで行くだけ。<strong>都市型娯楽の縮小版</strong>であり、東京と同じものを劣化した形で提供している</td></tr>
+      <tr class="key"><td><strong>クラブ・<br>ナイトクラブ</strong></td><td>出会いのある夜</td><td><strong>そもそも地方にほぼ存在しない。</strong>理由は3つ重なっている——<br>① <strong>風営法の「特定遊興飲食店営業」の許可</strong>が必要（深夜・遊興・飲酒の3要件）。用途地域の制限と設備投資が重い<br>② <strong>車社会で深夜に飲めない</strong>ため需要が構造的に薄い<br>③ 人口密度が足りず<strong>毎晩の集客が成立しない</strong><br><em>つまり「作らない」のではなく「作れない」</em></td></tr>
+      <tr><td>スナック</td><td>常連のコミュニティ</td><td>客層が中高年。学生は入らないし、入っても同年代がいない</td></tr>
+      <tr><td>大学のサークル飲み</td><td>継続的な所属</td><td>同一大学で完結するため<strong>男女比が変わらない</strong>（会津大学なら11.2%のまま）</td></tr>
+      <tr><td>街コン</td><td>男女が集まる場</td><td>県庁所在地でしか開催されない。<strong>「人気のある街コンは若者に人気のエリアで開催される」</strong>——魅力的な商店街が前提のモデルで、地方の大学都市では機能しない。しかも一回性</td></tr>
+      <tr><td>マッチングアプリ</td><td>相手を探す</td><td><strong>都市の人口密度を前提に設計</strong>されており、地方では母数が足りずネットワーク効果が働かない</td></tr>
+      <tr><td>放置（最多）</td><td>—</td><td>4年間が過ぎ、卒業生の8割が地域外へ出ていく</td></tr>
+    </table>
+
+    <h4>B. 地域活性化の担い手として競合するもの</h4>
+    <table class="mini">
+      <tr><th>プレイヤー</th><th>できること</th><th>解決できないこと（構造的な理由）</th></tr>
+      <tr class="key"><td><strong>地域活性化コンサル・<br>シンクタンク</strong></td><td>調査と計画の策定</td><td><strong>実行しない。報告書の納品で終わる。</strong>さらに失敗要因として指摘されているのが<strong>「テンプレ的アプローチ」</strong>——他地域で成功した施策をそのまま持ち込み、地元の現実に合わない結果になる</td></tr>
+      <tr><td>まちづくり会社</td><td>ハード整備・不動産</td><td>箱は作れても、<strong>毎週人を集め続ける運営はしない</strong></td></tr>
+      <tr><td>イベント会社</td><td>単発の集客</td><td>年に数回の打ち上げ花火。<strong>翌週には元に戻る</strong></td></tr>
+      <tr><td>自治体の直営事業</td><td>予算の執行</td><td><strong>職員数と専門人材が不足しており、実効性のある計画づくりも実行も難しい</strong>とされている</td></tr>
+    </table>
+
+    <p><em>つまり——「計画を書く人」はいる。「箱を作る人」もいる。「単発で盛り上げる人」もいる。</em><br>
+    <strong>だが「毎週、実際に人を集め続ける人」が、どこにもいない。</strong></p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">なぜ今、事業機会が<br>あるのか</th>
+  <td class="body">
+    <h4>なぜ大手がやらないのか</h4>
+    <p>答えは<em>「既存モデルが地方では構造的に成立しないから」</em>。</p>
+    <ol>
+      <li><strong>街コン大手</strong>——1回あたりの動員が取れないと採算に乗らない。かつモデルが「街の魅力」に依存しており、地方の大学都市では前提が崩れる</li>
+      <li><strong>マッチングアプリ</strong>——人口密度がすべて。地方に投資しても<strong>ネットワーク効果が働かず、構造的に成立しない</strong></li>
+      <li><strong>足を用意すると利益率が壊れる</strong>——イベント事業者にとって送迎は純粋な原価増。誰もやらない</li>
+      <li><strong>大学ごとに分断されている</strong>——束ねるには個別交渉が必要で、<strong>横展開コストが高すぎて大手が取りに来ない</strong></li>
+    </ol>
+    <ol start="5">
+      <li><strong>学生に払わせる前提だったから</strong>——学生は金がない。だから誰が設計しても単価が上がらず、事業として成立しなかった。<strong>支払者を大学に置き換えて初めて成立する</strong></li>
+    </ol>
+    <p><strong>問題は見えているが、既存の型では解けなかった。</strong>「大学が払い、大学をまたいで人を集め、足を用意し、運営は現地に委ねる」——この4つが揃った瞬間に空く市場である。</p>
+
+    <h4>なぜ今か</h4>
+    <ol>
+      <li><strong>若者の流出が限界に来ている</strong>——会津若松市の生産年齢人口は<strong>▲14.4%</strong>、人口は年1,000人ペースで減少。<strong>会津大学卒業生の8割が地域外へ。</strong>手を打たなければ街が持たない</li>
+      <li><strong>流出の理由が特定された</strong>——内閣府の調査で、若者が都市に住みたい理由の第2位が<strong>「娯楽の豊富さ」51.2%</strong>と示された。<em>雇用の次に効くのが「遊べるかどうか」だと国が把握している</em></li>
+      <li><strong>空間</strong>——地方の商店街には空き店舗が大量にあり、家賃が安い。<strong>固定費を持たずに場所を確保できる</strong></li>
+      <li><strong>需要</strong>——内閣府調査で「娯楽の豊富さ」が都市を選ぶ理由の51.2%。若者の流出理由として国が認識している</li>
+      <li><strong>制度</strong>——自治体には結婚支援・少子化対策の予算があり国が費用の一部を補助しているが、対象は社会人で<strong>学生は制度の空白</strong>。追加の財源として使える</li>
+    </ol>
+
+    <h4>模倣困難性 ── 後発が入れない理由</h4>
+    <p>このサービスは<strong>大学をまたぐこと自体が価値</strong>なので、1校だけの導入では価値が半分になる。<em>つまり同一地域に2校目が入った瞬間に価値が跳ね上がり、導入は地域単位で連鎖する。</em></p>
+    <p>そして<strong>先に人が集まった地域に、後発は入れない。</strong>コミュニティは「すでに人がいる場所」が勝つ。加えて、大学との契約・現地の店と送迎の委託ネットワーク・参加者コミュニティという3つの資産が、件数を重ねた分だけ厚くなる。</p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ 顧客獲得と成長戦略 ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="3">顧客獲得と<br>成長戦略</th>
+  <th class="minor">市場規模</th>
+  <td class="body">
+    <p><strong>市場は「学生の財布」ではなく「地域の法人予算」で測る。</strong>ここを間違えると市場が10分の1になる。</p>
+
+    <div class="calc">＜1都市あたりの年間単価＞
+  自治体（市）                              =  350万円
+  商工会議所・商店街                        =  250万円
+  大学 3校 × 200万円                        =  600万円
+  地元企業 4社 × 50万円                     =  200万円
+  学生（男子）＋提携飲食店                  =  216万円
+────────────────────────────────────────────────────
+  1都市あたり                               = 1,616万円
+
+＜母数の確定値＞
+  全国の大学数                                 812校
+    国立 85 / 公立 103 / 私立 624
+  東京都の大学数                               139校（全国の16.0%）
+  東京都の大学生数                          65.2万人（全国の25.8%）
+  → 三大都市圏（東京・大阪・愛知・神奈川・
+     京都・兵庫・埼玉・千葉）で 約400校
+  → 三大都市圏以外                          約 410校
+
+TAM ── 大学が所在する全国の都市
+  約300都市（812校 ÷ 平均2〜3校）  ← 要検証
+  × 1,616万円
+  = 約 50億円
+
+SAM ── 三大都市圏以外で、同一都市に大学が
+       2校以上ある地域
+  地方の大学 約410校 ÷ 平均2.5校 = 約160都市
+  × 1,616万円
+  = 約 26億円
+
+SOM ── 3年目に取りに行く規模
+  30都市（SAMの約19%）
+  = 約 5.0億円
+
+＜単価の妥当性＞
+  自治体  卒業生の流出は年 約4.2億円の経済損失（会津若松の試算）
+  商工会  街コン（宮コン）の経済効果は年6回で2億円
+  自治体  4つの政策目的を1事業で満たす</div>
+    <div class="blank"><b>確定済み：</b>大学数812校・東京139校（16.0%）・学生数の東京集中25.8%・私立大学の学費は、いずれも文部科学省の確定値。<br><b>要検証：</b>1都市あたりの平均大学数（2〜3校）と、各支払者の単価はなお仮置き。<strong>自治体の中心市街地活性化予算と商工会議所の事業予算の実勢を、Day 3で確認する。</strong></div>
+  </td>
+</tr>
+<tr>
+  <th class="minor">初期戦略</th>
+  <td class="body">
+    <h4>最初の1都市は、福島県会津若松市</h4>
+    <p><strong>面ではなく点で始める。</strong>そして最初の1都市に会津若松を選ぶ理由は4つある。</p>
+    <table class="mini">
+      <tr><th>1</th><td><strong>問題が全国で最も極端に現れている</strong><br>会津大学はコンピュータ理工学部のみの単科大学で、<strong>女子比率11.2%</strong>。全国の工学部平均16.7%を大きく下回る。<em>ここで解ければ、他のどの都市でも解ける</em></td></tr>
+      <tr><th>2</th><td><strong>同じ市内に供給側がいる</strong><br>会津大学短期大学部と複数の専門学校が市内にある。<strong>移動距離が短く、送迎コストが最小で済む</strong></td></tr>
+      <tr><th>3</th><td><strong>市が実証実験を歓迎している</strong><br>「スマートシティ会津若松」としてICT実証を積極的に誘致し、市自身が<strong>「12万人都市という実証実験に適切な規模」</strong>と表明している。<em>自治体との協業のハードルが全国で最も低い都市の一つ</em></td></tr>
+      <tr><th>4</th><td><strong>市にとっての課題が数字で出ている</strong><br>生産年齢人口が<strong>▲14.4%</strong>（総人口▲7%の2倍のペース）。<strong>会津大学卒業生の8割が地域外に就職</strong>している。市はすでにスマートシティAiCTで若者の地元定着に取り組んでおり、<em>予算をつける理由が既存の政策の中にある</em></td></tr>
+    </table>
+    <p><strong>会津若松で成立させてから、同じ構造を持つ地方大学都市へ展開する。</strong>長岡（長岡技術科学大学）、豊橋（豊橋技術科学大学）、室蘭（室蘭工業大学）など、理工系単科大学を抱える地方都市が全国にある。</p>
+    <div class="blank"><b>要確認：</b>会津大学短期大学部・市内の専門学校の学生数と女子比率。会津若松市の中心市街地の空き店舗数。Day 3で確認する。</div>
+    <h4>女子学生の参加を先に確保する（最重要）</h4>
+    <p><em>この事業の成否は、供給側である女子学生を集められるかだけで決まる。</em>男子学生は放っておいても集まる。だから初期の投資はすべてこちらに向ける。</p>
+    <ul>
+      <li><strong>参加費・送迎ともに完全無料にする。</strong>コストではなく供給側の獲得投資として扱う</li>
+      <li><strong>「出会い」を目的に掲げない。</strong>テーマ活動のあるコミュニティとして設計する</li>
+      <li><strong>友達同士で参加できる</strong>導線にする（1人で来なくていい）</li>
+      <li><strong>学生証確認</strong>と<strong>送迎</strong>で安全性を担保する。知らない人と2人きりにならない設計にする</li>
+      <li>看護・教育・短大の既存サークルや部活に、<strong>団体単位で</strong>声をかける</li>
+      <li><strong>短期大学292校（7.1万人）と専門学校2,658校（56.9万人）を対象に含める。</strong>大学だけを見ていると供給側の母数を取りこぼす</li>
+    </ul>
+    <p class="src">※ 男女で価格を変えることについて：これは両面市場における供給側への補助であり、飲食・イベント業界で一般的に用いられている設計である。差別ではなく、<strong>場が成立しなければ誰も便益を得られないという経済的理由</strong>に基づく。</p>
+    <h4>初期は無料開催で型をつくる</h4>
+    <p>最初の10回は会費無料。飲食実費のみ。<strong>「毎週ここに行けば人がいる」という状態を先につくる。</strong>コミュニティは初期密度がすべて。</p>
+    <h4>飲食店・自治体と組む</h4>
+    <p>平日夜が空いている店に貸切で入る。自治体には中心市街地活性化・空き店舗活用の枠で提案する。</p>
+  </td>
+</tr>
+<tr>
+  <th class="minor">中長期戦略</th>
+  <td class="body">
+    <h4>横展開する</h4>
+    <p>1都市で確立した<strong>運営マニュアル・テーマ活動のプログラム・大学交渉の型・送迎の委託先の探し方</strong>をパッケージ化し、他の地方大学都市に展開する。</p>
+    <h4>運営を現地学生に委譲する</h4>
+    <p>各都市のコミュニティマネージャーを現地学生の有償ポジションとして置く。<em>労働集約をここで薄める。</em>本部は型の提供と品質管理に徹する。</p>
+    <h4>模倣困難性を積む</h4>
+    <p>資産は3つ。<strong>①大学との関係 ②現地の店・送迎のネットワーク ③参加者コミュニティそのもの。</strong>とくに③は、後発が同じ都市に来ても「すでに人が集まっている場所」には勝てない。<em>コミュニティは先行者が強い。</em></p>
+    <h4>創りたい社会への道筋</h4>
+    <p>最終的に、地方大学に進学することが「4年間を諦めること」にならない状態をつくる。<strong>進学先を選ぶときに、青春の量を計算に入れなくていい社会。</strong></p><p>そして街にとっては、<em>大学が「若者を集めるだけの装置」から「若者が残る理由をつくる装置」に変わる。</em></p>
+  </td>
+</tr>
+</tbody>
+
+<!-- ============ 収益モデル ============ -->
+<tbody>
+<tr>
+  <th class="major" rowspan="2">収益モデル</th>
+  <th class="minor">ビジネスモデル</th>
+  <td class="body">
+    <figure>
+      <svg viewBox="0 0 700 350" role="img" aria-label="ビジネスモデル図。大学・商工会・自治体・地元企業の4者が法人として支払い、女子学生は無料、男子学生は原価程度を負担する。第二キャンパスは型・システム・送迎手配・データを提供し、現地の運営は学生スタッフが担う。">
+        <rect x="255" y="142" width="190" height="70" class="d-core"/>
+        <text x="350" y="169" text-anchor="middle" class="d-t-on">第二キャンパス</text>
+        <text x="350" y="189" text-anchor="middle" class="d-t-on" style="font-weight:400;font-size:10.5px">型・システム・送迎手配・データ</text>
+
+        <rect x="14" y="14" width="196" height="70" class="d-box"/>
+        <text x="112" y="38" text-anchor="middle" class="d-t">大学</text>
+        <text x="112" y="56" text-anchor="middle" class="d-s">学生募集の材料がほしい</text>
+        <text x="112" y="72" text-anchor="middle" class="d-s">年200万円/校</text>
+
+        <rect x="490" y="14" width="196" height="70" class="d-box"/>
+        <text x="588" y="34" text-anchor="middle" class="d-t">自治体・商工会議所・地元企業</text>
+        <text x="588" y="52" text-anchor="middle" class="d-s">来街 / 空き店舗 / 若者定着</text>
+        <text x="588" y="68" text-anchor="middle" class="d-s">350万 + 250万 + 50万×n</text>
+
+        <rect x="14" y="266" width="196" height="72" class="d-box"/>
+        <text x="112" y="290" text-anchor="middle" class="d-t">学生（複数大学）</text>
+        <text x="112" y="308" text-anchor="middle" class="d-s">女子 = 無料（供給側）</text>
+        <text x="112" y="324" text-anchor="middle" class="d-s">男子 = 1回500円（原価）</text>
+
+        <rect x="490" y="266" width="196" height="72" class="d-box"/>
+        <text x="588" y="290" text-anchor="middle" class="d-t">バス会社・提携飲食店</text>
+        <text x="588" y="308" text-anchor="middle" class="d-s">送迎の運行委託</text>
+        <text x="588" y="324" text-anchor="middle" class="d-s">平日夜の空席が埋まる</text>
+
+        <path d="M210 42 L255 42 L255 138" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="216" y="32" class="d-s">年間契約</text>
+
+        <path d="M490 42 L445 42 L445 138" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="400" y="32" class="d-s">年間契約</text>
+
+        <path d="M265 216 L265 300 L214 300" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="222" y="248" class="d-s">場・仕組み・送迎</text>
+
+        <path d="M210 320 L285 320 L285 216" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="222" y="262" class="d-s">男子のみ 実費</text>
+
+        <path d="M435 216 L435 300 L486 300" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="380" y="248" class="d-s">運行委託費・送客</text>
+
+        <path d="M350 138 L350 108 L112 108 L112 88" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="150" y="124" class="d-s">参加データ（個人非特定）→ 離脱予兆の通知</text>
+
+        <path d="M370 138 L370 118 L588 118 L588 88" class="d-arrow" marker-end="url(#a3)"/>
+        <text x="392" y="134" class="d-s">来街者数・消費額・経済効果のレポート</text>
+
+        <defs><marker id="a3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--rule-2)"/></marker></defs>
+      </svg>
+      <figcaption><strong>使う人と払う人が違う。</strong>女子学生は無料——ここに金を払わせると母数が集まらず、場そのものが成立しないため、<em>顧客ではなく供給として扱う。</em>男子学生は原価程度のみ。利益は自治体・商工会議所・大学・地元企業の4者から出す。<strong>主収益は地域側（自治体・商工会議所）に置く。</strong><br><strong>そして当社は現地の運営をしない。</strong>運営は現地の学生スタッフが担い、当社は型とシステムを提供する側に立つ。ここが人手を抱え込まないための設計である。</figcaption>
+    </figure>
+  </td>
+</tr>
+<tr>
+  <th class="minor">マネタイズ</th>
+  <td class="body">
+    <h4>設計思想 ── これは両面市場である</h4>
+    <p>このサービスの供給制約は<strong>女子学生の参加者数</strong>である。男子学生はいくらでも集まるが、女子学生が来なければ場が成立しない。<em>したがって女子学生は「顧客」ではなく「供給」として扱う。</em></p>
+    <p>プラットフォーム事業の定石どおり、<strong>供給側を無料にして獲得し、需要側と法人から回収する。</strong>学生から利益を取ろうとした瞬間にこの事業は死ぬ。</p>
+    <table class="mini">
+      <tr><th>区分</th><th>対象</th><th>金額</th><th>考え方</th></tr>
+      <tr class="key"><td><strong>供給側</strong></td><td><strong>女子学生</strong></td><td class="n"><strong>無料</strong></td><td><strong>参加費・送迎ともに無料。飲食のみ実費。</strong>ここに金を払わせると母数が集まらず、場そのものが成立しない</td></tr>
+      <tr><td>需要側</td><td>男子学生</td><td class="n">1回 500円<br>（月4回で2,000円）</td><td><strong>原価をほぼ回収するだけの水準。</strong>利益は取らない。街コン1回5,000〜6,000円に対して1/10</td></tr>
+    </table>
+
+    <h4>法人側 ── 利益はここから出す</h4>
+    <p><strong>主収益は地域側（自治体・商工会議所）に置く。</strong>大学は3番目である。理由は、この事業がもたらす便益のうち最も金額が大きいのが「中心市街地に若者が毎週来ること」だからである。</p>
+    <table class="mini">
+      <tr><th>#</th><th>支払者</th><th>金額</th><th>払う理由</th></tr>
+      <tr class="key"><td class="n">1</td><td><strong>自治体（市）</strong></td><td class="n"><strong>年 350万円</strong></td><td><strong>1つの事業で4つの政策目的を満たす</strong>——中心市街地活性化／空き店舗活用／若者の地域定着／飲酒運転の抑止。<br><strong>経産省「戦略的中心市街地商業等活性化支援事業費補助金」はソフト事業も対象</strong>で、認定まちづくり会社等が実施主体になれる。<em>新規財源ではなく既存の補助制度に乗せられる</em></td></tr>
+      <tr class="key"><td class="n">2</td><td><strong>商工会議所・<br>商店街振興組合</strong></td><td class="n"><strong>年 250万円</strong></td><td><strong>街コンの起源は2004年宇都宮「宮コン」で、商店街の活性化策だった（年6回で経済効果2億円）。</strong>会員店の売上と来街者が直接の便益。<em>払う前例が業界内にある</em></td></tr>
+      <tr><td class="n">3</td><td>大学</td><td class="n">年 200万円<br>／1校</td><td><strong>学生募集の材料</strong>になる。定員割れが私立の53.2%に達するなか、「学生生活の充実」を具体的に示せる中身が要る。加えて工学部は<strong>女子学生の獲得</strong>が課題であり、女子が孤立しない環境は訴求材料になる</td></tr>
+      <tr><td class="n">4</td><td>地元企業</td><td class="n">年 50万円<br>／1社</td><td>新卒採用で苦戦している地方企業にとって、学生との継続接点になる</td></tr>
+      <tr><td class="n">5</td><td>提携飲食店</td><td class="n">1回 20,000円</td><td>平日夜の空席が確定で埋まる</td></tr>
+    </table>
+
+    <h4>なぜ自治体・商工会議所・大学が同時に払うのか</h4>
+    <p><strong>同じ1つの場が、3者それぞれの別の課題を同時に解くから。</strong></p>
+    <ul>
+      <li><strong>自治体</strong>——中心市街地に人が戻り、空き店舗が埋まり、若者が定着し、飲酒運転が減る</li>
+      <li><strong>商工会議所</strong>——会員店で若者が金を使い、来街者数が増える</li>
+      <li><strong>大学</strong>——学生生活の充実を、志願者に具体的に示せる材料ができる</li>
+    </ul>
+    <p><em>1者あたりの負担は小さいが、合算すると事業として成立する。</em>これは地域事業の標準的な組み方であり、行政・商工団体にとって「単独では出しにくいが、複数で分担するなら出せる」金額に収めている。</p>
+
+    <h4>ユニットエコノミクス（1都市・年間）<span class="chk">仮置き</span></h4>
+    <p class="src">前提：大学3校／会員 男女各200人／週1回・年48回開催</p>
+    <div class="calc">＜収入＞
+  自治体（市）                              =  3,500,000円
+  商工会議所・商店街                        =  2,500,000円
+  大学     3校 × 200万円                    =  6,000,000円
+  地元企業 4社 × 50万円                     =  2,000,000円
+  男子学生 200人 × 500円 × 48回 × 参加率25% =  1,200,000円
+  提携飲食店 48回 × 2万円                   =    960,000円
+──────────────────────────────────────────────────────────
+  収入計                                    = 16,160,000円
+    うち地域側（自治体＋商工会議所）        =  6,000,000円（37%）
+    うち教育側（大学）                      =  6,000,000円（37%）
+
+＜支出＞
+  送迎の運行委託  48回 × 5.5万円            = -2,640,000円
+  現地の学生スタッフ 4名                    =   -920,000円
+  テーマ活動の運営費  48回 × 2万円          =   -960,000円
+  カスタマーサクセス（1名で5都市担当）      = -1,200,000円
+  ※ 女子学生の参加費無料は機会損失であり原価ではない
+  ※ 飲食費は学生の実費のため原価に含まない
+──────────────────────────────────────────────────────────
+  支出計                                    = -5,720,000円
+
+  年間粗利（1都市）                         = 10,440,000円
+  粗利率                                    =       64.6%
+
+  ※ 送迎費は貸切バスの実勢（マイクロバス
+     5時間・100kmで54,450円〜）に基づく</div>
+    <p class="src">※ 送迎費は貸切バスの実勢価格に基づく。法人の契約単価と会員数は仮置きのため、Day 3で差し替える。</p>
+
+    <h4>なぜスケールするのか</h4>
+    <p><strong>①自社で運営しない。</strong>現地の運営は学生スタッフが担い、当社は型・システム・送迎手配・測定を提供する。<em>都市が増えても本部の人数はほぼ増えない。</em>これは「常駐して人を張る」従来の地域活性化事業との決定的な差である。システム開発費は全都市で共通のため、都市数が増えるほど1都市あたりの固定費は下がる。</p>
+    <p><strong>②同一地域に2校目が入ると価値が跳ね上がる。</strong>大学をまたぐことがこのサービスの本質なので、<strong>1校だけの導入では価値が半分</strong>になる。導入は地域単位で連鎖する。<em>そして先に人が集まった地域には、後発が入れない。</em></p>
+    <p><strong>③積み上がる資産が3つある。</strong>大学・商工会・自治体との契約関係／現地の店と送迎の委託ネットワーク／参加者コミュニティそのもの。とくに3つ目は、後発が同じ都市に来ても「すでに人がいる場所」には勝てない。</p>
+  </td>
+</tr>
+</tbody>
+
+</table>
+</div>
+
+<footer>
+  Business Contest KING 2026 ／ Eチーム ／ 第二キャンパス 事業計画書 たたき台 v1（2026.08.28）<br>
+  <strong>「要検証」「要記入」のついた項目は裏が取れていない。</strong>提出前に必ず差し替えること。<br>
+  未記入の最重要項目：創りたい社会に定めた経緯（チームの原体験）／当事者ヒアリングによるインサイト／会津若松市と商工会議所の事業予算の実勢／道路運送法（送迎の委託形態）の確認。
+</footer>
+
+</div>
+
+</body>
+</html>
